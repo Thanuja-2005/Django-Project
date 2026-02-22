@@ -1,1 +1,3 @@
 web:gunicorn sample.wsgi
+
+settings.py/SECRET_KEY='django-insecure-@n5*puawd_n@old*oz9zd6kh(_vb&rt@-^539ykj9gn@a^@as3'
